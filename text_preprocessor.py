@@ -1,6 +1,8 @@
 
 import nltk
 import spacy
+nltk.download("punkt_tab", quiet=True)
+nltk.download("stopwords", quiet=True)
 
 from nltk.tokenize import word_tokenize
 from nltk.corpus import stopwords
