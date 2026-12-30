@@ -1,3 +1,5 @@
+For setting up project 1st time:
+
 Step 1. Open the extracted project folder in VS Code.
 Step 2. Open the VS Code terminal (`Ctrl + ``).
 Step 3. Create a new virtual environment: python -m venv venv
@@ -11,7 +13,7 @@ Streamlit will provide a local address, usually: http://localhost:8501
 
 --------------------------------------------------------------------------------------------------------------------------------------------------
 
-To open the project next time: 
+To open the project (if locally setup): 
 
 1. Open the project's folder
 2. Go to terminal and type: .\venv\Scripts\Activate.ps1(venv will be shown before path)
